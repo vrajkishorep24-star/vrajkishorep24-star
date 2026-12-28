@@ -13,12 +13,14 @@ I’m a software engineering student building backend systems and applied AI pro
       <strong><a href="https://github.com/vrajkishorep24-star/APIx_v1">APIx_v1</a></strong><br>
       A real-time domestic airfare index prototype for a MoSPI problem statement under SIH.<br><br>
       <sub>PYTHON · DATA PIPELINES · APIS</sub>
+      <br><br><img src="./assets/projects/apix.gif?v=1" alt="Animated airfare index chart" width="100%">
     </td>
     <td width="50%" valign="top">
       <sub>02 &nbsp; / &nbsp; MODEL ROUTING</sub><br><br>
       <strong><a href="https://github.com/vrajkishorep24-star/ThinkNRoute">ThinkNRoute</a></strong><br>
       Routes prompts across model providers, balancing cost, latency, and quality.<br><br>
       <sub>FASTAPI · NEXT.JS · LLMs</sub>
+      <br><br><img src="./assets/projects/thinknroute.gif?v=1" alt="Animated model routing diagram" width="100%">
     </td>
   </tr>
   <tr>
@@ -27,12 +29,14 @@ I’m a software engineering student building backend systems and applied AI pro
       <strong><a href="https://github.com/vrajkishorep24-star/trading_bot">trading_bot</a></strong><br>
       A Python CLI for placing and managing orders on Binance Futures Testnet.<br><br>
       <sub>PYTHON · REST APIS</sub>
+      <br><br><img src="./assets/projects/trading-bot.gif?v=1" alt="Animated trading candlestick chart" width="100%">
     </td>
     <td width="50%" valign="top">
       <sub>04 &nbsp; / &nbsp; CONSTRUCTION TECH</sub><br><br>
       <strong><a href="https://github.com/vrajkishorep24-star/BuildWise">BuildWise</a></strong><br>
       Planning tools for construction estimates, schedules, blueprints, and resources.<br><br>
       <sub>FLASK · PYTHON · JAVASCRIPT</sub>
+      <br><br><img src="./assets/projects/buildwise.gif?v=1" alt="Animated construction floor plan" width="100%">
     </td>
   </tr>
 </table>
