@@ -1,38 +1,29 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=%24+whoami;Vraj+Kishore+Patnaik;Software+Engineer+%7C+Backend+%7C+Applied+AI" alt="Animated terminal introduction" />
-</p>
+<p align="right"><sub>ENGINEERING INDEX &nbsp; / &nbsp; BACKEND · SYSTEMS · APPLIED AI</sub></p>
 
-```text
-> building: backend systems, APIs, and intelligent applications
-> focus:    practical engineering, clean architecture, reproducible results
-> location: India
-```
+# Vraj Kishore <em>Patnaik</em>
 
-## Selected Engineering
+`> building useful software, one system at a time`
 
-| Project | Engineering summary | Technologies |
-|---|---|---|
-| [APIx_v1](https://github.com/vrajkishorep24-star/APIx_v1) | Real-time airfare index prototype for a MoSPI problem statement under SIH. | Python, data pipelines, APIs |
-| [ThinkNRoute](https://github.com/vrajkishorep24-star/ThinkNRoute) | Routes prompts across model providers using quality, latency, and cost trade-offs. | Python, FastAPI, Next.js |
-| [trading_bot](https://github.com/vrajkishorep24-star/trading_bot) | CLI for placing and managing Binance Futures Testnet orders. | Python, REST APIs |
-| [BuildWise](https://github.com/vrajkishorep24-star/BuildWise) | Construction planning system for estimates, schedules, blueprints, and resources. | Python, Flask, JavaScript |
+I’m a software engineering student interested in backend development, data systems, and applied AI. I like projects where the technical choices matter as much as the demo.
 
-## Stack
+<sub>BASED IN INDIA &nbsp; / &nbsp; OPEN TO BUILDING</sub>
 
-```text
-Languages   Python · JavaScript · SQL
-Backend     FastAPI · Flask · REST APIs
-Frontend    React · Next.js
-Data        SQLite · Docker · Git
-```
+## Selected work
+
+| 01 &nbsp; / &nbsp; DATA SYSTEMS | 02 &nbsp; / &nbsp; MODEL ROUTING |
+|---|---|
+| **[APIx_v1](https://github.com/vrajkishorep24-star/APIx_v1)**<br>Real-time domestic airfare index prototype for a MoSPI problem statement under SIH.<br><br><sub>PYTHON · DATA PIPELINES · APIS</sub> | **[ThinkNRoute](https://github.com/vrajkishorep24-star/ThinkNRoute)**<br>Routes prompts across model providers, balancing cost, latency, and quality.<br><br><sub>FASTAPI · NEXT.JS · LLMs</sub> |
+| 03 &nbsp; / &nbsp; DEVELOPER TOOLS | 04 &nbsp; / &nbsp; CONSTRUCTION TECH |
+| **[trading_bot](https://github.com/vrajkishorep24-star/trading_bot)**<br>Python CLI for placing and managing orders on Binance Futures Testnet.<br><br><sub>PYTHON · REST APIS</sub> | **[BuildWise](https://github.com/vrajkishorep24-star/BuildWise)**<br>Construction planning app for estimates, schedules, blueprints, and resources.<br><br><sub>FLASK · PYTHON · JAVASCRIPT</sub> |
+
+## Tools I use
+
+`Python` &nbsp; `JavaScript` &nbsp; `FastAPI` &nbsp; `Flask` &nbsp; `React` &nbsp; `Next.js` &nbsp; `SQL` &nbsp; `Docker` &nbsp; `Git`
+
+<p align="right"><sub>ALWAYS LEARNING &nbsp; / &nbsp; ALWAYS SHIPPING</sub></p>
 
 <p align="center">
-  <a href="https://github.com/vrajkishorep24-star">
-    <img src="https://github-readme-stats.vercel.app/api?username=vrajkishorep24-star&show_icons=true&hide_title=true&hide_border=true&theme=transparent&text_color=8B949E&icon_color=58A6FF&title_color=58A6FF" alt="GitHub statistics" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="mailto:vrajkishorep24@gmail.com">Email</a> ·
-  <a href="https://github.com/vrajkishorep24-star">GitHub</a>
+  <a href="mailto:vrajkishorep24@gmail.com">EMAIL</a>
+  &nbsp; / &nbsp;
+  <a href="https://github.com/vrajkishorep24-star">GITHUB</a>
 </p>
